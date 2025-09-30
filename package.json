@@ -1,0 +1,31 @@
+{
+  "name": "api-fastify",
+  "version": "1.0.0",
+  "description": "A Node API using Fastify",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --no-warnings server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/weider86/node-api-fastify.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/weider86/node-api-fastify/issues"
+  },
+  "homepage": "https://github.com/weider86/node-api-fastify#readme",
+  "dependencies": {
+    "fastify": "^5.6.1",
+    "pg": "^8.16.3",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
